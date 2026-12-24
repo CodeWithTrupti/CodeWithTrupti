@@ -16,15 +16,6 @@ I'm looking for entry-level **DevOps, Linux Administrator, System Administrator 
 | **Storage** | RAID, LVM, iSCSI, NAS/SAN |
 | **HPC and clusters** | Slurm, PBS Pro, MPI, Hadoop |
 
-## What I'm building now
-
-**GreenGuard-HPC: an energy-aware, self-monitoring Slurm cluster**
-C-DAC final project, team of 4. **My role: security and monitoring.**
-
-- A 3-node Slurm cluster that powers down idle compute nodes and wakes them when needed
-- A Python script that reads Linux logs and takes a node out of service when a suspicious program runs from a temporary folder
-- Monitoring for node status, sleeping nodes, estimated energy saved and alerts
-
 ## Background
 
 - B.E. Computer Science Engineering, Savitribai Phule Pune University, 2026
